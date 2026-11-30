@@ -1,0 +1,18 @@
+.welcome-section {
+  padding: 32px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.welcome-section h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--color-text-primary);
+}
+
+.welcome-section p {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}
